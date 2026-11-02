@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01T13:37:44.328Z",
+  "generated_at": "2026-11-02T15:13:18.298Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1735,6 +1735,19 @@
       "last_pushed_at": "2026-11-01T13:37:45.226Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:845": {
+      "kind": "problem",
+      "id": "845",
+      "title": "ColumnTransformer-Style Dispatcher",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/845",
+      "path": "problems/0845-columntransformer-style-dispatcher",
+      "first_solved_at": "2026-11-02T15:13:17.158Z",
+      "last_pushed_at": "2026-11-02T15:13:17.158Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }
