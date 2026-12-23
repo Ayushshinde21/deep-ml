@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-05T13:43:41.788Z",
+  "generated_at": "2026-12-23T14:56:16.199Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1792,6 +1792,19 @@
       "path": "math/0038-log-likelihood-gradients",
       "first_solved_at": "2026-11-05T13:43:41.534Z",
       "last_pushed_at": "2026-11-05T13:43:41.534Z"
+    },
+    "problem:1820": {
+      "kind": "problem",
+      "id": "1820",
+      "title": "Recursive Least Squares for Simple Linear Regression",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1820",
+      "path": "problems/1820-recursive-least-squares-for-simple-linear-regression",
+      "first_solved_at": "2026-12-23T14:56:47.789Z",
+      "last_pushed_at": "2026-12-23T14:56:47.789Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
