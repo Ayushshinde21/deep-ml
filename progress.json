@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:33:09.734Z",
+  "generated_at": "2026-12-25T14:34:10.762Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1844,6 +1844,19 @@
       "last_pushed_at": "2026-12-25T14:33:42.936Z",
       "language": "python",
       "lines": 65
+    },
+    "problem:848": {
+      "kind": "problem",
+      "id": "848",
+      "title": "Dummy Regressor Baseline",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/848",
+      "path": "problems/0848-dummy-regressor-baseline",
+      "first_solved_at": "2026-12-25T14:34:44.804Z",
+      "last_pushed_at": "2026-12-25T14:34:44.804Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
